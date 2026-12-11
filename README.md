@@ -38,4 +38,5 @@ shasum -a 256 <file>      # compare with plugins.json
   [python-build-standalone](https://github.com/astral-sh/python-build-standalone), and the libraries it links in
   (OpenSSL, SQLite, libffi, xz, bzip2, zlib, mpdecimal, expat and others), plus Graphify's Python dependencies. Their
   licence texts: [`graphify/THIRD_PARTY_NOTICES`](graphify/THIRD_PARTY_NOTICES), and inside each package in `licenses/`
-  (each wheel's own licence is in its `.dist-info` folder).
+  (the Python wheels' own licence files, where a wheel ships one, are in its `.dist-info` folder; the licence each
+  declares is in its `METADATA`).
